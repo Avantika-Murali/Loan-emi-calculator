@@ -1,0 +1,19 @@
+Microsoft Windows [Version 10.0.26100.4061]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Avantika>javac -version
+javac 24.0.1
+
+C:\Users\Avantika>cd "C:\Users\Avantika\OneDrive\Desktop\LoanEMI"
+
+C:\Users\Avantika\OneDrive\Desktop\LoanEMI>javac -cp ".;C:\Users\Avantika\Downloads\mysql-connector-j-9.3.0\mysql-connector-j-9.3.0.jar" LoanEMICalculator.java
+
+C:\Users\Avantika\OneDrive\Desktop\LoanEMI>java -cp ".;C:\Users\Avantika\Downloads\mysql-connector-j-9.3.0\mysql-connector-j-9.3.0\mysql-connector-j-9.3.0.jar" LoanEMICalculator
+Enter your name: Gokul
+Enter loan amount: 40000
+Enter annual interest rate (%): 2
+Enter duration (in years): 2
+Monthly EMI is: 1701.61
+Loan details saved to database.
+
+C:\Users\Avantika\OneDrive\Desktop\LoanEMI>
